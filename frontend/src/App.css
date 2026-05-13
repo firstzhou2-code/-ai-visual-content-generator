@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0f0f14;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+header h1 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #888;
+  font-size: 14px;
+}
+
+.form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.form input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #1a1a24;
+  color: #e0e0e0;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form input:focus {
+  border-color: #6c5ce7;
+}
+
+.form button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #6c5ce7;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.form button:hover:not(:disabled) {
+  background: #5a4bd1;
+}
+
+.form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #3a1a1a;
+  color: #ff6b6b;
+  margin-bottom: 24px;
+}
+
+.result .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+section {
+  background: #1a1a24;
+  border: 1px solid #2a2a3a;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+section h2 {
+  font-size: 15px;
+  color: #6c5ce7;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+section h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+dl {
+  display: grid;
+  gap: 8px;
+}
+
+dt {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+}
+
+dd {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.tagline {
+  color: #6c5ce7;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.prompt-box {
+  margin-bottom: 12px;
+}
+
+.prompt-box label {
+  font-size: 12px;
+  color: #888;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.prompt-box pre {
+  font-size: 12px;
+  color: #aaa;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.5;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.prompt-params {
+  font-size: 12px;
+  color: #666;
+}
+
+.scores {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.score-item {
+  display: grid;
+  grid-template-columns: 90px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.score-bar {
+  height: 6px;
+  background: #2a2a3a;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.score-bar div {
+  height: 100%;
+  background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+  border-radius: 3px;
+  transition: width 0.4s;
+}
+
+.overall {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.overall strong {
+  color: #a29bfe;
+  font-size: 22px;
+}
+
+.suggestions {
+  margin-top: 8px;
+  color: #ffa502;
+  font-size: 13px;
+}
+
+.image-section {
+  grid-column: 1 / -1;
+}
+
+.image-section img {
+  width: 100%;
+  max-width: 512px;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  justify-content: center;
+}
+
+.actions button {
+  padding: 10px 24px;
+  border: 1px solid #6c5ce7;
+  border-radius: 8px;
+  background: transparent;
+  color: #6c5ce7;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actions button:hover:not(:disabled) {
+  background: #6c5ce7;
+  color: #fff;
+}
+
+.actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
